@@ -59,3 +59,6 @@ The site runs at `http://localhost:3000`. Submitting the viewing form opens the 
 Deploy the Next.js frontend and configure `NEXT_PUBLIC_BOOKING_EMAIL` at build time. Visitors need a mail app or browser mail handler configured; the form opens a draft and they must press Send. Deploy the Bun API separately only if you need its direct booking endpoint; configure `FRONTEND_ORIGIN` and SMTP values as API runtime secrets, and use `/health` for its health check.
 
 The viewing form defaults to `akyadav901075508@gmail.com`. Do not put SMTP credentials or other secrets in `NEXT_PUBLIC_*` variables.
+
+## public website link : https://aurelia-residences-omega.vercel.app/
+
