@@ -1,0 +1,43 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Aurelia property website",
+      "type": "shell",
+      "command": "npm",
+      "args": ["run", "dev"],
+      "isBackground": true
+    },
+    {
+      "label": "Run Aurelia booking API",
+      "type": "shell",
+      "command": "npm",
+      "args": ["exec", "--yes", "--package=bun", "--", "bun", "run", "src/index.js"],
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "isBackground": true
+    },
+    {
+      "label": "Check API JavaScript syntax",
+      "type": "shell",
+      "command": "node",
+      "args": ["--check", "server/src/index.js"],
+      "isBackground": false
+    },
+    {
+      "label": "Build Aurelia property website",
+      "type": "shell",
+      "command": "npm",
+      "args": ["run", "build"],
+      "isBackground": false
+    },
+    {
+      "label": "Run booking API tests",
+      "type": "shell",
+      "command": "npm",
+      "args": ["test"],
+      "isBackground": false
+    }
+  ]
+}

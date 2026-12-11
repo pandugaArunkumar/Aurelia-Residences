@@ -1,0 +1,20 @@
+{
+  "name": "aurelia-residences-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/index.js",
+    "start": "bun src/index.js"
+  },
+  "dependencies": {
+    "@elysiajs/cors": "^1.3.3",
+    "bun": "^1.4.5",
+    "elysia": "^1.3.8",
+    "nodemailer": "^10.6.6",
+    "zod": "^4.6.6"
+  },
+  "devDependencies": {
+    "@types/nodemailer": "^6.4.17"
+  }
+}
